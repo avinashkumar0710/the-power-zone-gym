@@ -1,0 +1,13 @@
+{
+  "name": "the-power-zone-gym",
+  "version": "1.0.0",
+  "description": "The Power Zone Gym — Sunder Nagar, Raipur, Chhattisgarh",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
